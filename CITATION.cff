@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "如果您引用本书，请使用以下信息。"
+type: book
+title: "道路的长期记忆：道路数据管理系统的原理、指标与方法"
+authors:
+  - family-names: "张"
+    given-names: "福生"
+year: 2026
+month: 12
+version: "1.0"
+license: "CC-BY-NC-SA-4.0"
+abstract: >-
+  本书讨论道路数据管理系统（HDMS）的原理、指标与方法：以长期、连续、可比较、可复算的数据，
+  为道路建立持续更新的记忆。全书 32 章，分七篇，配图 40 幅。
+keywords:
+  - 道路数据管理
+  - HDMS
+  - 交通指标
+  - 道路工程
+  - 交通工程
+language: "zh-CN"
+url: "https://github.com/dazhang6802/hdms"
+repository-code: "https://github.com/dazhang6802/hdms"
