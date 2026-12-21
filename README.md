@@ -11,6 +11,7 @@
 - 在线阅读页：部署 GitHub Pages 后的地址为 `https://dazhang6802.github.io/hdms/`（仓库内对应 `docs/index.html`，可直接用浏览器打开本地文件预览）。
 - 下载 PDF：`dist/道路的长期记忆.pdf`（在线阅读页内为 `docs/downloads/road-memory.pdf`）。
 - 下载 EPUB：`dist/道路的长期记忆.epub`（在线阅读页内为 `docs/downloads/road-memory.epub`）。
+- 下载指标速查卡：`附件/道路的长期记忆-附件-指标速查卡.pdf`（在线阅读页内为 `docs/downloads/road-memory-cards.pdf`）。速查卡共 190 张，按 A4 每页 6 张排版，可作为阅读本书时的随手查阅附件。
 
 > 本仓库按“**Markdown 源 + 自动构建的 PDF/EPUB + 在线阅读页**”组织：改一份 Markdown，推送后由 GitHub Actions 自动重建三种产物并部署在线阅读页。
 
@@ -20,6 +21,8 @@
 .
 ├── 书稿/                  # 全书 Markdown 源文件（序、前言、32 章、附录 A–D、作者简介等，共 42 个 .md）
 ├── 图/                    # 插图源文件（PNG 300 dpi + PDF 矢量）与公式 SVG
+├── 附件/
+│   └── 道路的长期记忆-附件-指标速查卡.pdf   # 190 项指标速查卡（33 页）
 ├── assets/cover.png       # 封面图
 ├── scripts/
 │   ├── build_pdf.py       # 生成 A4 版 PDF（WeasyPrint + PyMuPDF）

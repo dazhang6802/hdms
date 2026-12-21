@@ -21,6 +21,10 @@ for src, dst in [("道路的长期记忆.pdf", "road-memory.pdf"), ("道路的�
     p = os.path.join(BASE, "dist", src)
     if os.path.exists(p):
         shutil.copy2(p, os.path.join(DOCS, "downloads", dst))
+# 指标速查卡作为本书附件
+p_cards = os.path.join(BASE, "附件", "道路的长期记忆-附件-指标速查卡.pdf")
+if os.path.exists(p_cards):
+    shutil.copy2(p_cards, os.path.join(DOCS, "downloads", "road-memory-cards.pdf"))
 
 chapters = sorted(f for f in os.listdir(SHU) if re.match(r"\d\d-第.*\.md$", f))
 FILES = ["00-序.md", "00-前言.md"] + chapters + [
@@ -176,6 +180,7 @@ index = f"""<!DOCTYPE html>
     <div class="buttons" id="download">
       <a class="btn" href="downloads/road-memory.pdf">下载 PDF</a>
       <a class="btn ghost" href="downloads/road-memory.epub">下载 EPUB</a>
+      <a class="btn ghost" href="downloads/road-memory-cards.pdf">下载指标速查卡</a>
       <a class="btn ghost" href="#toc">在线阅读</a>
     </div>
   </div>
